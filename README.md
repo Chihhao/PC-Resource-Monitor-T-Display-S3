@@ -2,10 +2,21 @@
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)  [![Platform](https://img.shields.io/badge/platform-ESP32--S3-green.svg)](https://www.espressif.com/)  [![Language](https://img.shields.io/badge/language-C%2B%2B%20%7C%20C%23-orange.svg)]()  
 
-這是一個基於 **LILYGO T-Display S3** 開發板的電腦資源監控專案。  
-透過 USB Serial 連接，配合 Windows 端應用程式 (**OpenInfo_TDisplayS3_Win**)，將電腦的 CPU、GPU、RAM 等硬體資訊即時顯示在 ESP32-S3 的彩色螢幕上。  
-
 ![Project Demo](images/demo.gif)  
+
+這是一個基於 **LILYGO T-Display S3** 開發板的電腦資源監控專案。  
+透過 USB Serial 連接，配合 Windows 端應用程式，將電腦的 CPU、RAM、Disk、Network 等硬體資訊即時顯示在 ESP32-S3 的彩色螢幕上。  
+
+## 📸 截圖 (Screenshots)
+
+### 儀表板模式  
+![Dashboard](images/dashboard.jpg)  
+
+### 時鐘模式  
+![Clock](images/clock.jpg)  
+
+### 大圖監控模式  
+![Graph](images/graph.jpg)  
 
 ## 📂 專案結構 (Project Structure)
 
@@ -43,7 +54,7 @@
 
 ### 2. 電腦端 (PC Client)
 - **作業系統**: Windows 10 / 11
-- **執行環境**: .NET Framework
+- **執行環境**: .NET Framework 4.7.2
 - **核心組件**: `LibreHardwareMonitorLib` (已包含於專案中)
 
 ## 🚀 安裝與使用指南 (Installation)
@@ -72,17 +83,6 @@
   - **睡眠控制**：支援一鍵關閉螢幕進入省電模式。
   - **自動排程**：具備定時自動切換顯示模式的功能。
 
-## 📸 截圖 (Screenshots)
-
-### Dashboard  
-![Dashboard](images/dashboard.jpg)  
-
-### Clock Mode  
-![Clock](images/clock.jpg)  
-
-### Big Graph  
-![Graph](images/graph.jpg)  
-
 ## 3D 列印外殼 (3D Printed Case)
 
 ![3D Case](images/case.png)  
@@ -97,4 +97,4 @@
 A: 請務必檢查 `TFT_eSPI` 的 `User_Setup_Select.h` 檔案，確認已取消註解 `Setup206_LilyGo_T_Display_S3.h`。
 
 **Q: 電腦端顯示 "Access Denied" 或無法連線？**
-A: 請確認沒有其他軟體 (如 Arduino Serial Monitor 或 Cura) 正在佔用該 COM Port。
+A: 請確認沒有其他軟體 (如 Arduino Serial Monitor 或 Cura) 正在佔用該 COM Port。ß
