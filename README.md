@@ -18,6 +18,9 @@
 ### 大圖監控模式  
 ![Graph](images/graph.jpg)  
 
+### Windows 監控軟體介面
+![Windows Client UI](images/win_ui.png)
+
 ## 📂 專案結構 (Project Structure)
 
 - **`arduino-code/`**: ESP32-S3 的韌體原始碼 (.ino)。
