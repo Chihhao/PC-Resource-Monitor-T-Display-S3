@@ -1,0 +1,13 @@
+
+# System
+.DS_Store
+
+# Visual Studio / C#
+.vs/
+**/bin/
+**/obj/
+*.user
+
+# Python
+__pycache__/
+*.pyc

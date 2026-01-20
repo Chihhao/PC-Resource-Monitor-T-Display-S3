@@ -1,0 +1,2 @@
+default_fqbn: esp32:esp32:esp32s3:PSRAM=opi,FlashSize=16M,USBMode=hwcdc,CDCOnBoot=cdc,PartitionScheme=huge_app,CPUFreq=240,FlashMode=qio,UploadSpeed=921600
+default_port: /dev/ttyACM0
